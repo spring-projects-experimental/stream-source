@@ -43,7 +43,7 @@ Maven artifact coordinates:
 <dependency>
     <groupId>io.spring.streamsource</groupId>
     <artifactId>stream-source</artifactId>
-    <version>0.8.0-SNAPSHOT</version>
+    <version>0.8.0</version>
 </dependency>
 ```
 
