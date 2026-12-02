@@ -47,6 +47,9 @@ Maven artifact coordinates:
 </dependency>
 ```
 
-[JSpecify](https://jspecify.dev/) and [SLF4J](https://www.slf4j.org/) are the only required dependencies.
+[JSpecify](https://jspecify.dev/) is the only required dependency.
+
+Logging goes to Log4j 2.x or
+[SLF4J](https://www.slf4j.org/) if present on the classpath, or to `java.util.logging` otherwise.
 
 Snapshots via https://repo.spring.io/snapshot.

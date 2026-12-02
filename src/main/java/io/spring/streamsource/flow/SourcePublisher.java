@@ -14,9 +14,9 @@ import java.util.concurrent.atomic.AtomicReference;
 import java.util.concurrent.locks.LockSupport;
 
 import io.spring.streamsource.Source;
+import io.spring.streamsource.log.Logger;
+import io.spring.streamsource.log.LoggerFactory;
 import org.jspecify.annotations.Nullable;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 /**
  * {@link Publisher} that receives from a {@link Source} on a background thread,
