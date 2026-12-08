@@ -14,9 +14,9 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import io.spring.streamsource.BlockingQueueExchange;
 import io.spring.streamsource.Exchange;
 import io.spring.streamsource.Sink;
+import io.spring.streamsource.log.Logger;
+import io.spring.streamsource.log.LoggerFactory;
 import org.jspecify.annotations.Nullable;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 /**
  * A helper class create a {@link Sink} to fan out items to a list of {@code Sink}

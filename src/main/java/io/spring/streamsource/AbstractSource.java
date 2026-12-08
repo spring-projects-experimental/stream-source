@@ -3,9 +3,9 @@ package io.spring.streamsource;
 import java.io.IOException;
 import java.util.concurrent.atomic.AtomicReference;
 
+import io.spring.streamsource.log.Logger;
+import io.spring.streamsource.log.LoggerFactory;
 import org.jspecify.annotations.Nullable;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 /**
  * Convenient base class for {@link Source} implementations that pre-implements
