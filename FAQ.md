@@ -59,7 +59,7 @@ From a code perspective, `Producer` can feel more convenient.
 It puts the producer in control of the producing loop.
 By comparison, `Source` produces only when called, one item at a time.
 
-`Producer` is well suited to be delared in a lambda.
+`Producer` is well suited to be declared in a lambda.
 
 For this convenience `Producer` needs an `Exchange` and a separate thread to operate independently of the consumer loop.
 By comparison, `Source` is more flexible and can either be pulled from directly (in the same thread) or adapted to `Producer` and pulled indirectly from through an `Exchange`.
